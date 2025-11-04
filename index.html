@@ -1,35 +1,15 @@
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <title>Marc Faithfull</title>
-    <style>
-        .carousel-container {
-            width: 100%;
-            overflow: hidden;
-            text-align: center;
-            font-size: 1.5rem;
-            font-family: sans-serif;
-            padding: 20px;
-            height: 60px;
-            position: relative;
-        }
-
-        .carousel-text {
-            opacity: 0;
-            position: absolute;
-            width: 100%;
-            transition: opacity 0.5s ease-in-out;
-        }
-
-        .carousel-text.active {
-            opacity: 1;
-        }
-    </style>
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 <div style="text-align: center;">
-    <h1>I am a musician</h1>
+    <h1>I am also a musician</h1>
     <p>and my name is Marc</p>
     <img src="images/181975716.jpeg" alt="MarcShortHair">
 
@@ -47,20 +27,11 @@
     <div class="carousel-container">
         <div class="carousel-text active">Welcome to my music page!</div>
         <div class="carousel-text">Check out my music.</div>
-        <div class="carousel-text">I play guitar, piano, drums, ukulele and I sing.</div>
+        <div class="carousel-text">I play guitar, piano, drums and I sing.</div>
         <div class="carousel-text">Check me out on Soundcloud - JustAPieceOfThePuzzle</div>
     </div>
 </div>
 
-<script>
-    const texts = document.querySelectorAll('.carousel-text');
-    let index = 0;
-
-    setInterval(() => {
-        texts[index].classList.remove('active');
-        index = (index + 1) % texts.length;
-        texts[index].classList.add('active');
-    }, 3000);
-</script>
+<script src="js/script.js"></script>
 </body>
 </html>
